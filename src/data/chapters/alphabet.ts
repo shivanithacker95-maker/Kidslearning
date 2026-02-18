@@ -1,0 +1,301 @@
+import { Chapter, Lesson, AlphabetContent } from '../types';
+
+const alphabetLessons: Lesson[] = [
+  {
+    id: 'alphabet-a',
+    type: 'alphabet',
+    content: {
+      letter: 'A',
+      word: 'Apple',
+      image: require('../../../assets/images/alphabet/apple.png'),
+      audio: null, // require('../../../assets/audio/words/apple.mp3'),
+      color: '#FF6B6B',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-b',
+    type: 'alphabet',
+    content: {
+      letter: 'B',
+      word: 'Ball',
+      image: require('../../../assets/images/alphabet/ball.png'),
+      audio: null, // require('../../../assets/audio/words/ball.mp3'),
+      color: '#4DABF7',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-c',
+    type: 'alphabet',
+    content: {
+      letter: 'C',
+      word: 'Cat',
+      image: require('../../../assets/images/alphabet/cat.png'),
+      audio: null, // require('../../../assets/audio/words/cat.mp3'),
+      color: '#FF9F43',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-d',
+    type: 'alphabet',
+    content: {
+      letter: 'D',
+      word: 'Dog',
+      image: require('../../../assets/images/alphabet/dog.png'),
+      audio: null, // require('../../../assets/audio/words/dog.mp3'),
+      color: '#A29BFE',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-e',
+    type: 'alphabet',
+    content: {
+      letter: 'E',
+      word: 'Elephant',
+      image: require('../../../assets/images/alphabet/elephant.png'),
+      audio: null, // require('../../../assets/audio/words/elephant.mp3'),
+      color: '#95E1D3',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-f',
+    type: 'alphabet',
+    content: {
+      letter: 'F',
+      word: 'Fish',
+      image: require('../../../assets/images/alphabet/fish.png'),
+      audio: null, // require('../../../assets/audio/words/fish.mp3'),
+      color: '#4FC3F7',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-g',
+    type: 'alphabet',
+    content: {
+      letter: 'G',
+      word: 'Gift',
+      image: require('../../../assets/images/alphabet/Gift.png'),
+      audio: null, // require('../../../assets/audio/words/gift.mp3'),
+      color: '#BA68C8',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-h',
+    type: 'alphabet',
+    content: {
+      letter: 'H',
+      word: 'House',
+      image: require('../../../assets/images/alphabet/House.png'),
+      audio: null, // require('../../../assets/audio/words/house.mp3'),
+      color: '#FFB74D',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-i',
+    type: 'alphabet',
+    content: {
+      letter: 'I',
+      word: 'Icecream',
+      image: require('../../../assets/images/alphabet/icecream.png'),
+      audio: null, // require('../../../assets/audio/words/icecream.mp3'),
+      color: '#F06292',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-j',
+    type: 'alphabet',
+    content: {
+      letter: 'J',
+      word: 'Juice',
+      image: require('../../../assets/images/alphabet/Juice.png'),
+      audio: null, // require('../../../assets/audio/words/juice.mp3'),
+      color: '#FFA726',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-k',
+    type: 'alphabet',
+    content: {
+      letter: 'K',
+      word: 'Kite',
+      image: require('../../../assets/images/alphabet/Kite.png'),
+      audio: null, // require('../../../assets/audio/words/kite.mp3'),
+      color: '#66BB6A',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-l',
+    type: 'alphabet',
+    content: {
+      letter: 'L',
+      word: 'Lion',
+      image: require('../../../assets/images/alphabet/Lion.png'),
+      audio: null, // require('../../../assets/audio/words/lion.mp3'),
+      color: '#FFCA28',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-m',
+    type: 'alphabet',
+    content: {
+      letter: 'M',
+      word: 'Monkey',
+      image: require('../../../assets/images/alphabet/monkey.png'),
+      audio: null, // require('../../../assets/audio/words/monkey.mp3'),
+      color: '#8D6E63',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-n',
+    type: 'alphabet',
+    content: {
+      letter: 'N',
+      word: 'Nest',
+      image: require('../../../assets/images/alphabet/Nest.png'),
+      audio: null, // require('../../../assets/audio/words/nest.mp3'),
+      color: '#9CCC65',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-o',
+    type: 'alphabet',
+    content: {
+      letter: 'O',
+      word: 'Orange',
+      image: require('../../../assets/images/alphabet/Orange.png'),
+      audio: null, // require('../../../assets/audio/words/orange.mp3'),
+      color: '#FF9800',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-p',
+    type: 'alphabet',
+    content: {
+      letter: 'P',
+      word: 'Parrot',
+      image: require('../../../assets/images/alphabet/Parrot.png'),
+      audio: null, // require('../../../assets/audio/words/parrot.mp3'),
+      color: '#00BCD4',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-q',
+    type: 'alphabet',
+    content: {
+      letter: 'Q',
+      word: 'Queen',
+      image: require('../../../assets/images/alphabet/Queen.png'),
+      audio: null, // require('../../../assets/audio/words/queen.mp3'),
+      color: '#E91E63',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-r',
+    type: 'alphabet',
+    content: {
+      letter: 'R',
+      word: 'Rabbit',
+      image: require('../../../assets/images/alphabet/Rabbit.png'),
+      audio: null, // require('../../../assets/audio/words/rabbit.mp3'),
+      color: '#FFEB3B',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-s',
+    type: 'alphabet',
+    content: {
+      letter: 'S',
+      word: 'Sun',
+      image: require('../../../assets/images/alphabet/Sun.png'),
+      audio: null, // require('../../../assets/audio/words/sun.mp3'),
+      color: '#FFC107',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-t',
+    type: 'alphabet',
+    content: {
+      letter: 'T',
+      word: 'Turtle',
+      image: require('../../../assets/images/alphabet/turtle.png'),
+      audio: null, // require('../../../assets/audio/words/turtle.mp3'),
+      color: '#4CAF50',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-u',
+    type: 'alphabet',
+    content: {
+      letter: 'U',
+      word: 'Umbrella',
+      image: require('../../../assets/images/alphabet/Umbrella.png'),
+      audio: null, // require('../../../assets/audio/words/umbrella.mp3'),
+      color: '#9C27B0',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-v',
+    type: 'alphabet',
+    content: {
+      letter: 'V',
+      word: 'Violin',
+      image: require('../../../assets/images/alphabet/Violin.png'),
+      audio: null, // require('../../../assets/audio/words/violin.mp3'),
+      color: '#795548',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-w',
+    type: 'alphabet',
+    content: {
+      letter: 'W',
+      word: 'Watch',
+      image: require('../../../assets/images/alphabet/watch.png'),
+      audio: null, // require('../../../assets/audio/words/watch.mp3'),
+      color: '#607D8B',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-x',
+    type: 'alphabet',
+    content: {
+      letter: 'X',
+      word: 'Xylophone',
+      image: require('../../../assets/images/alphabet/Xylophone.png'),
+      audio: null, // require('../../../assets/audio/words/xylophone.mp3'),
+      color: '#FF5722',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-y',
+    type: 'alphabet',
+    content: {
+      letter: 'Y',
+      word: 'Yak',
+      image: require('../../../assets/images/alphabet/Yak.png'),
+      audio: null, // require('../../../assets/audio/words/yak.mp3'),
+      color: '#3F51B5',
+    } as AlphabetContent,
+  },
+  {
+    id: 'alphabet-z',
+    type: 'alphabet',
+    content: {
+      letter: 'Z',
+      word: 'Zebra',
+      image: require('../../../assets/images/alphabet/Zebra.png'),
+      audio: null, // require('../../../assets/audio/words/zebra.mp3'),
+      color: '#000000',
+    } as AlphabetContent,
+  },
+];
+
+export const alphabetChapter: Chapter = {
+  id: 'alphabet',
+  title: 'Alphabet',
+  ageGroup: '2-3',
+  icon: '🔤',
+  color: '#FF1493',
+  backgroundColor: '#FFB6E1',
+  lessons: alphabetLessons,
+  order: 1,
+};
